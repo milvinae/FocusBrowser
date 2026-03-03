@@ -10,7 +10,8 @@ A simple, privacy-focused Android browser that blocks distracting websites.
 - **No permissions abuse** - Only uses INTERNET permission
 - **No tracking** - Completely private, no data collection
 - **Works with VPN** - Compatible with ProtonVPN and other VPNs
-- **Simple code** - ~250 lines, easy to review and modify
+- **Simple code** - ~850 lines, easy to review and modify
+- **works with Brick Android** - Brick for android fails to block URLs so it's all or nothing. NoSocial lets you keep a web browser without the browser bypass. Just block all other browsers. 
 
 ## Features
 
@@ -19,7 +20,7 @@ A simple, privacy-focused Android browser that blocks distracting websites.
 ✅ Back/forward navigation  
 ✅ Refresh button  
 ✅ Loading progress indicator  
-✅ Beautiful blocked page when accessing restricted sites  
+✅ 'Blocked' page when accessing restricted sites  
 ✅ Customizable blocklist  
 
 ## Security & Privacy
@@ -81,7 +82,7 @@ A simple, privacy-focused Android browser that blocks distracting websites.
 
 **Step 6: Block Other Browsers**
 ```
-1. Install AppBlock from Play Store
+1. Install AppBlock from Play Store (or any other app blocking app or hardware)
 2. Block Chrome, Firefox, and any other browsers
 3. Enable Strict Mode during high-risk hours (e.g., 7pm-11pm)
 4. NoSocial is now your only browser option
@@ -235,23 +236,16 @@ NoSocial/
 - Rebuild and reinstall the app
 - Check other browsers aren't installed
 
-## Permissions Explained
+## Permissions
 
 **INTERNET** - Required to load web pages  
 **ACCESS_NETWORK_STATE** - Optional, to check if internet is available
 
 That's it! No location, camera, contacts, or any invasive permissions.
 
-## Comparison with Alternatives
+## What about Alternatives
 
-| Solution | Privacy | Blocks URLs | Works with VPN | Bypass-proof |
-|----------|---------|-------------|----------------|--------------|
-| **NoSocial** | ✅ Excellent | ✅ Yes | ✅ Yes | ✅ With AppBlock |
-| Brick | ❌ Accessibility | ✅ Yes | ✅ Yes | ✅ Physical device |
-| NextDNS | ⚠️ DNS queries | ✅ Yes | ❌ Conflicts | ⚠️ Can disable |
-| Root + hosts | ❌ Security risk | ✅ Yes | ✅ Yes | ✅ System-level |
-| Balance Phone | ✅ Good | ✅ Yes | ✅ Yes | ✅ OS-level |
-| Browser extensions | ✅ Good | ✅ Yes | ✅ Yes | ❌ Easily disabled |
+NoSocial won't stop your access to social media as a standalone app. Use with alternative apps like AppBlock or Brick to block social media without relying on a local VPN. NoSocial works with your VPN to keep things private.
 
 ## Disclaimer
 
@@ -272,7 +266,7 @@ This code is provided as-is for personal use. Feel free to modify and improve it
 
 ## Contributing
 
-Since this is a personal project for your own use, you can modify it however you like. Consider sharing improvements with the community if you make something cool!
+Since this is a personal project for your own use, you can modify it however you like. Share improvements if you want.
 
 ## Support
 
@@ -284,10 +278,10 @@ If you encounter issues:
 
 ## Final Notes
 
-**This browser is intentionally simple.** It does one thing well: blocks distracting sites while respecting your privacy. You can enhance it with Claude Code to add whatever features you need.
+**This browser is intentionally simple.** It does one thing well: blocks distracting sites while respecting your privacy. 
 
-**Security reminder:** You built this yourself from reviewable source code. This is more secure than installing random APKs from the internet.
+**Security reminder:** You built this yourself from reviewable source code - check the code before using
 
 **Privacy reminder:** This browser has zero tracking, zero analytics, and zero network requests except for the pages you explicitly visit.
 
-Enjoy your focused browsing! 🎯
+
